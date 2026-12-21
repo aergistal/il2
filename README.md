@@ -2,7 +2,7 @@
 
 [View on GitHub Pages](https://aergistal.github.io/il2/)  
 
-Version: 7.008 (09/06/2026)  
+Version: 8.002 (08/12/2026)  
 
 ## Planes
 
